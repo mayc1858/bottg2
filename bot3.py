@@ -196,7 +196,7 @@ async def file_handler(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
 # запуск 
 def main():
-    app = ApplicationBuilder().token("8566547434:AAEqeLCsQNzyuFu3Nlg2nBMDB6B0TOk3i_Q").build()
+    app = ApplicationBuilder().token("токен боиа").build()
 
     app.add_handler(CommandHandler("start", start))
     app.add_handler(MessageHandler(filters.Document.ALL & ~filters.COMMAND, file_handler))
@@ -232,3 +232,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
